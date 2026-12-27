@@ -126,8 +126,9 @@ if not IMAGES_DIR.exists():
 if IMAGES_DIR.exists():
     app.mount("/images", StaticFiles(directory=str(IMAGES_DIR)), name="images")
 
-# Serve frontend static assets
-FRONTEND_DIR = BASE_DIR / "frontend"
+# Serve frontend static assets (prefer Vite production build in frontend/dist when present)
+_FRONTEND_DIST_DIR = BASE_DIR / "frontend" / "dist"
+FRONTEND_DIR = _FRONTEND_DIST_DIR if (_FRONTEND_DIST_DIR / "index.html").exists() else (BASE_DIR / "frontend")
 if FRONTEND_DIR.exists():
     app.mount("/static", StaticFiles(directory=str(FRONTEND_DIR)), name="frontend_static")
 

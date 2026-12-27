@@ -26,3 +26,4 @@ data/images/*
 Thumbs.db
 .DS_Store
 .env
+node_modules

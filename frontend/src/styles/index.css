@@ -1,0 +1,163 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@theme {
+  --color-crimson: var(--crimson-primary);
+  --color-crimson-hover: var(--crimson-hover);
+  --color-crimson-light: var(--crimson-light);
+  --color-canvas: var(--bg-canvas);
+  --color-surface: var(--bg-surface);
+  --color-elevated: var(--bg-elevated);
+  --color-subtle: var(--bg-subtle);
+  --color-ink: var(--text-primary);
+  --color-muted: var(--text-secondary);
+  --color-tertiary: var(--text-tertiary);
+  --color-border-subtle: var(--border-subtle);
+  --color-border-strong: var(--border-strong);
+  --font-sans: var(--font-arabic);
+  --font-latin: var(--font-latin);
+  --font-mono: var(--font-mono);
+}
+
+:root {
+  --bg-canvas: #F7F8F9;
+  --bg-surface: #FFFFFF;
+  --bg-elevated: #FFFFFF;
+  --bg-subtle: #F1F5F9;
+  --bg-hover: #F8FAFC;
+  --bg-thumb: #EEF2F6;
+
+  --header-bg: rgba(20, 24, 33, 0.94);
+  --header-sub: rgba(31, 38, 52, 0.96);
+  --header-border: rgba(255, 255, 255, 0.10);
+
+  --text-primary: #0F172A;
+  --text-secondary: #475569;
+  --text-tertiary: #64748B;
+
+  --border-subtle: #E2E8F0;
+  --border-strong: #CBD5E1;
+
+  --crimson-primary: #E00000;
+  --crimson-hover: #C20000;
+  --crimson-light: #FEE2E2;
+  --crimson-soft: rgba(224, 0, 0, 0.08);
+
+  --grade-emerald: #0F766E;
+  --grade-emerald-bg: #CCFBF1;
+  --grade-amber: #D97706;
+  --grade-amber-bg: #FEF3C7;
+  --grade-blue: #2563EB;
+  --grade-blue-bg: #DBEAFE;
+
+  --skeleton-base: #EEF2F6;
+  --skeleton-highlight: #E2E8F0;
+
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 4px 12px -2px rgba(15, 23, 42, 0.08), 0 2px 4px -1px rgba(15, 23, 42, 0.04);
+  --shadow-lg: 0 14px 28px -6px rgba(15, 23, 42, 0.12), 0 4px 10px -2px rgba(15, 23, 42, 0.05);
+
+  --font-arabic: 'Cairo', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-latin: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+[data-theme="dark"] {
+  --bg-canvas: #0B1120;
+  --bg-surface: #131C31;
+  --bg-elevated: #1C2742;
+  --bg-subtle: #18233C;
+  --bg-hover: #1C2742;
+  --bg-thumb: #18233C;
+
+  --header-bg: rgba(11, 17, 32, 0.92);
+  --header-sub: rgba(19, 28, 49, 0.96);
+  --header-border: rgba(148, 163, 184, 0.14);
+
+  --text-primary: #F8FAFC;
+  --text-secondary: #94A3B8;
+  --text-tertiary: #8B9BB4;
+
+  --border-subtle: rgba(148, 163, 184, 0.16);
+  --border-strong: rgba(148, 163, 184, 0.30);
+
+  --crimson-primary: #FF3B3B;
+  --crimson-hover: #E00000;
+  --crimson-light: rgba(255, 59, 59, 0.18);
+  --crimson-soft: rgba(255, 59, 59, 0.14);
+
+  --grade-emerald: #2DD4BF;
+  --grade-emerald-bg: rgba(20, 184, 166, 0.16);
+  --grade-amber: #FBBF24;
+  --grade-amber-bg: rgba(245, 158, 11, 0.16);
+  --grade-blue: #60A5FA;
+  --grade-blue-bg: rgba(59, 130, 246, 0.18);
+
+  --skeleton-base: #18233C;
+  --skeleton-highlight: #243356;
+
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 6px 16px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 16px 32px rgba(0, 0, 0, 0.55);
+}
+
+html {
+  font-family: var(--font-arabic);
+  scroll-behavior: smooth;
+  color-scheme: light;
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+html[dir="ltr"] {
+  font-family: var(--font-latin);
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  min-height: 100dvh;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.font-mono-code {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom shimmer for skeletons */
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.skeleton-shimmer {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--skeleton-base);
+}
+
+.skeleton-shimmer::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(90deg, transparent, var(--skeleton-highlight), transparent);
+  animation: shimmer 1.4s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton-shimmer::after {
+    animation: none;
+  }
+}
+
+/* Leaflet map fixes */
+.leaflet-container {
+  font-family: inherit;
+  z-index: 1;
+}

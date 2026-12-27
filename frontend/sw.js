@@ -2,7 +2,7 @@
  * Anti-Fesal (آنتي فصال) — Lightweight App Shell & Offline Fallback Service Worker
  */
 
-const CACHE_NAME = 'antifesal-shell-v1';
+const CACHE_NAME = 'antifesal-shell-v2';
 const APP_SHELL_URLS = [
   '/',
   '/index.html',
@@ -96,20 +96,16 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Static app assets: stale-while-revalidate
+  // Static app assets: network-first so updates apply immediately, fallback to cache offline
   event.respondWith(
-    caches.match(request).then((cached) => {
-      const networkFetch = fetch(request)
-        .then((response) => {
-          if (response && response.ok) {
-            const copy = response.clone();
-            caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
-          }
-          return response;
-        })
-        .catch(() => cached);
-
-      return cached || networkFetch;
-    })
+    fetch(request)
+      .then((response) => {
+        if (response && response.ok) {
+          const copy = response.clone();
+          caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
+        }
+        return response;
+      })
+      .catch(() => caches.match(request))
   );
 });

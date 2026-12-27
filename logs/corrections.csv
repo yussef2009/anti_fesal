@@ -1,3 +1,6 @@
 timestamp,item_id,original_grade,corrected_grade,original_price,corrected_price,merchant_notes,reviewer_id
 2026-11-27T11:08:35.604378,AF-121DAC,A,A,14500.0,10000.0,Merchant override,gate_admin
 2026-11-27T11:53:21.972592,AF-7909BF,A,A,14500.0,10000.0,Merchant override,gate_admin
+2026-11-27T18:22:42.453120,AF-B7C399,A,A,14500.0,10000.0,Merchant override,gate_admin
+2026-12-01T12:46:04.142049,AF-F1C651,A,A,14500.0,10000.0,Merchant override,gate_admin
+2026-12-06T10:10:42.757251,AF-15B7CC,A,A,14500.0,10000.0,Merchant override,gate_admin

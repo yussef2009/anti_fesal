@@ -1737,6 +1737,7 @@ function applyLanguage(lang) {
 
   // Re-render active dynamic views cleanly
   if (state.allDistrictItems.length > 0 || state.hasLoadedShowroomOnce) {
+    updateShowroomCategoryCounts();
     applyShowroomFiltersAndRender(false);
   }
   if (state.currentView === 'account' && state.currentUser) {
@@ -2444,6 +2445,7 @@ function activatePortalDom(viewName, updateHash) {
   if (updateHash && window.location.hash !== `#${viewName}`) {
     window.location.hash = `#${viewName}`;
   }
+  window.scrollTo({ top: 0, behavior: 'auto' });
 }
 
 function handleHashRouting() {
