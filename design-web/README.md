@@ -36,3 +36,6 @@ through `window.assetUrl(...)`. If you later push with normal git, you can resto
 - `app.js`, `app2.js`, `features.js` — marketplace flows, chat, admin, delivery, seller assistant
 - `assets-data.js` — embedded demo images
 - `vercel.json` — static deployment config (framework: null)
+
+Logo: clever fox price-tag mark (option 8), embedded in `logo-data.js` as data URIs; used in header, login and favicon.
+Preview: https://anti-fesal-auwfdp8u3-yussef2009s-projects.vercel.app

@@ -407,8 +407,6 @@ function setLang(newLang){
   document.documentElement.lang=lang;
   document.documentElement.dir=(lang==="en")?"ltr":"rtl";
   updatePageTitle();
-  document.getElementById("brandLogo").textContent=t("logo");
-  document.getElementById("loginLogo").textContent=t("logo");
   langBtn.textContent=t("langBtn");
   langBtn.setAttribute("aria-label",t("langBtnAria"));
 

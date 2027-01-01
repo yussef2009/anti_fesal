@@ -67,8 +67,9 @@ svg.ic{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;str
 .top.scrolled{box-shadow:var(--header-shadow)}
 .brand{display:flex;align-items:center;gap:12px;min-width:0}
 .brand>div{min-width:0}
-.logo{width:46px;height:46px;flex:none;border:2px solid var(--border);border-radius:12px;background:var(--orange);
-  color:var(--on-strong);display:grid;place-items:center;font-weight:800;font-size:24px;box-shadow:4px 4px 0 var(--shadow)}
+.logo{width:52px;height:52px;flex:none;border:2px solid var(--border);border-radius:14px;background:#fbf5ec;
+  display:grid;place-items:center;box-shadow:4px 4px 0 var(--shadow);overflow:hidden}
+.logo img{width:100%;height:100%;object-fit:contain;padding:2px}
 .brand h1{margin:0;font-size:26px;font-weight:800;line-height:1.2}
 .brand h1 span{color:var(--orange-dark)}
 .brand p{margin:1px 0 0;color:var(--muted);font-weight:600;font-size:13.5px;display:none}
@@ -505,7 +506,7 @@ html[dir="ltr"] #loginPhone{text-align:left}
   .demo-bar,.presenter{margin-inline:-12px;padding-inline:12px}
   .demo-bar{font-size:12.5px;line-height:1.5;padding:8px 12px}
   .top{padding:10px 0;gap:8px;flex-wrap:nowrap}
-  .logo{width:38px;height:38px;font-size:20px;border-radius:10px;box-shadow:3px 3px 0 var(--shadow)}
+  .logo{width:42px;height:42px;border-radius:11px;box-shadow:3px 3px 0 var(--shadow)}
   .brand{gap:9px;min-width:0}
   .brand h1{font-size:19.5px;white-space:nowrap}
   .brand p{display:none}

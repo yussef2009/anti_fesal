@@ -9,7 +9,10 @@
 (function(){var t="light";try{if(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)t="dark";}catch(e){}
 document.documentElement.setAttribute("data-theme",t);document.documentElement.style.colorScheme=t;})();
 </script>
-<link rel="icon" href="data:,">
+<link rel="icon" id="faviconLink" type="image/png" sizes="512x512" href="data:,">
+<meta property="og:title" content="آنتي فصال — Anti-Fesal">
+<meta property="og:description" content="سعر ثابت، مفيش فصال — حاجات مستعملة متقيّمة بالذكاء الاصطناعي">
+<meta property="og:image" id="ogImage" content="">
 <title>آنتي فصال</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -46,7 +49,7 @@ document.documentElement.setAttribute("data-theme",t);document.documentElement.s
 
   <header class="top">
     <div class="brand">
-      <div class="logo" id="brandLogo" aria-hidden="true">ف</div>
+      <div class="logo" id="brandLogo"><img data-logo alt="Anti-Fesal fox logo" width="46" height="46"></div>
       <div>
         <h1 data-i18n-html="brandName">آنتي <span>فصال</span></h1>
         <p data-i18n="brandSub">سعر ثابت، مفيش فصال — حاجات مستعملة متقيّمة</p>
@@ -379,7 +382,7 @@ document.documentElement.setAttribute("data-theme",t);document.documentElement.s
     <!-- LOGIN -->
     <section class="page" data-page="login">
       <div class="login-wrap">
-        <div class="logo" id="loginLogo" aria-hidden="true">ف</div>
+        <div class="logo" id="loginLogo"><img data-logo alt="Anti-Fesal fox logo" width="46" height="46"></div>
         <h2 data-i18n="loginTitle">أهلًا بيك في آنتي فصال</h2>
         <p data-i18n="loginDesc">ادخل برقم موبايلك. هنبعتلك كود تأكيد، ومش هنطلب منك أي دفع مقدم في أي مرحلة.</p>
         <div class="seg">
@@ -638,6 +641,7 @@ document.documentElement.setAttribute("data-theme",t);document.documentElement.s
 </div>
 
 <script src="assets-data.js"></script>
+<script src="logo-data.js"></script>
 <script>document.getElementById("prodImg").src=window.assetUrl("assets/phone.jpg");</script>
 <script src="app.js"></script>
 
