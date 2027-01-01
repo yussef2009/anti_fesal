@@ -1,0 +1,647 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" id="themeColor" content="#fbf5ec">
+<script>
+(function(){var t="light";try{if(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)t="dark";}catch(e){}
+document.documentElement.setAttribute("data-theme",t);document.documentElement.style.colorScheme=t;})();
+</script>
+<link rel="icon" href="data:,">
+<title>آنتي فصال</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="features.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.5S4 15.5 4 9.8A4.6 4.6 0 0 1 12 7a4.6 4.6 0 0 1 8 2.8c0 5.7-8 10.7-8 10.7Z"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="m4 11 8-7 8 7"/><path d="M6 9.5V20h12V9.5"/><path d="M10 20v-5h4v5"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c1.4-3.4 4.2-5 7.5-5s6.1 1.6 7.5 5"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="M4 8.5 12 4l8 4.5v7L12 20l-8-4.5Z"/><path d="M4 8.5 12 13l8-4.5M12 13v7"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l2-2.5h6L17 8h3v11H4Z"/><circle cx="12" cy="13" r="3.6"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5 5l1.7 1.7M17.3 17.3 19 19M19 5l-1.7 1.7M6.7 17.3 5 19"/></symbol>
+  <symbol id="i-out" viewBox="0 0 24 24"><path d="M14 5h5v14h-5M10 8l-4 4 4 4M6 12h11"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4H6.5A2.5 2.5 0 0 1 4 13.5Z"/><path d="M8.5 8.5h7M8.5 11.8h4.5"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M21 4 3 11l7 3 3 7 8-17Z"/><path d="m10 14 5-5"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v5.5c0 4.6 3 8.4 7 9.5 4-1.1 7-4.9 7-9.5V6l-7-3Z"/><path d="m9.2 12.2 2 2 3.8-4"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M3 6.5h11v9H3Z"/><path d="M14 9.5h4l3 3v3h-7Z"/><circle cx="7" cy="17" r="2"/><circle cx="17.5" cy="17" r="2"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 1.9 5.3L19 10.2l-5.1 1.9L12 17.5l-1.9-5.4L5 10.2l5.1-1.9Z"/><path d="M19 4v3M17.5 5.5h3M5.5 16.5v2.5M4.25 17.75h2.5"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="11" height="12" rx="2"/><path d="M15.5 8.5V6a2 2 0 0 0-2-2H6.5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h2"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 6v5h-5"/><path d="M19.2 14.5A7.5 7.5 0 1 1 17.3 7L20 11"/></symbol>
+</svg>
+
+<div class="wrap">
+  <div class="demo-bar" data-i18n="demoBar">نسخة للعرض — البيانات والصور تجريبية ولسه مفيش بيع فعلي</div>
+
+  <header class="top">
+    <div class="brand">
+      <div class="logo" id="brandLogo" aria-hidden="true">ف</div>
+      <div>
+        <h1 data-i18n-html="brandName">آنتي <span>فصال</span></h1>
+        <p data-i18n="brandSub">سعر ثابت، مفيش فصال — حاجات مستعملة متقيّمة</p>
+      </div>
+    </div>
+    <nav class="topnav" id="topnav" data-i18n-aria="navMainAria" aria-label="التنقل الرئيسي">
+      <button data-nav="home"><svg class="ic"><use href="#i-home"/></svg><span data-i18n="navHome">الرئيسية</span></button>
+      <button data-nav="favorites"><svg class="ic"><use href="#i-heart"/></svg><span data-i18n="navFavs">المفضلة</span><span class="fav-count" id="favCount">0</span></button>
+      <button class="ai-btn" data-nav="sell" data-i18n-aria="navSellAria" aria-label="بيع وتقييم بالذكاء الاصطناعي"><svg class="ic"><use href="#i-camera"/></svg><span data-i18n="navSell">بيع بالـAI</span></button>
+      <button data-nav="orders"><svg class="ic"><use href="#i-box"/></svg><span data-i18n="navOrders">طلباتي</span></button>
+      <button data-nav="profile"><svg class="ic"><use href="#i-user"/></svg><span data-i18n="navProfile">حسابي</span></button>
+    </nav>
+    <div class="top-actions">
+      <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch to English">EN</button>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false" aria-label="تفعيل الوضع الليلي">
+        <svg class="ic ic-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+        <svg class="ic ic-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <span class="to-dark" data-i18n="themeDark">ليلي</span><span class="to-light" data-i18n="themeLight">نهاري</span>
+      </button>
+      <button class="tools-toggle" id="toolsToggle" type="button" aria-expanded="false">أدوات العرض ▾</button>
+    </div>
+  </header>
+
+  <nav class="presenter" id="presenter" data-i18n-aria="presenterAria" aria-label="أدوات العرض">
+    <div class="row">
+      <span class="lbl" data-i18n="presenterPages">الصفحات:</span>
+      <span id="chips" style="display:contents"></span>
+    </div>
+    <div class="row row2">
+      <span class="lbl" data-i18n="presenterScenarios">سيناريوهات العرض:</span>
+      <span class="seg-sm" role="group" data-i18n-aria="scenarioGroupAria" aria-label="سيناريو عدد الصور">
+        <button type="button" data-scenario="4" data-i18n="scenarioFull">سيناريو: صور كاملة</button>
+        <button type="button" data-scenario="1" data-i18n="scenarioLow">سيناريو: صور ناقصة</button>
+      </span>
+      <span class="hint-sm" data-i18n="presenterHint">أداة عرض برّه التطبيق: بتحاكي أثر عدد الصور على ثقة التقييم (دوس تاني عشان تلغيها). تحت حد القبول 0.80 الإعلان بيستنى مراجعة بشرية.</span>
+    </div>
+  </nav>
+
+  <main class="app-main" id="screen" data-i18n-aria="appMainAria" aria-label="تطبيق آنتي فصال">
+
+    <!-- HOME -->
+    <section class="page" data-page="home">
+      <div class="apphead hero-head reveal">
+        <div class="hero">
+          <h2 data-i18n="heroTitle">حاجات مستعملة متصورة ومتقيمة، وسعرها باين من الأول</h2>
+          <p data-i18n="heroDesc">كل منتج اتقيّم من الصور: الشكل والعيوب الظاهرة ودرجة الحالة من A لـ D. بتشوف السعر وتفكيكه قبل ما تقابل البائع، والدفع بعد المعاينة.</p>
+        </div>
+        <div class="hero-side">
+          <label class="search">
+            <svg class="ic"><use href="#i-search"/></svg>
+            <input id="searchInput" type="search" data-i18n-placeholder="searchPh" data-i18n-aria="searchAria" placeholder="دور على كوتشي 42، موبايل، شنطة…" aria-label="ابحث عن منتج">
+          </label>
+        </div>
+      </div>
+      <div class="inner home-inner">
+        <div class="cats" id="cats"></div>
+        <div class="filter-row">
+          <label for="sortSelect" data-i18n="sortLabel">رتب حسب</label>
+          <select id="sortSelect">
+            <option value="new" selected data-i18n="sortNew">الأحدث</option>
+            <option value="priceAsc" data-i18n="sortPriceAsc">السعر من الأقل</option>
+            <option value="priceDesc" data-i18n="sortPriceDesc">السعر من الأعلى</option>
+          </select>
+        </div>
+        <div class="area-chips" id="areaChips" data-i18n-aria="areaFilterAria" aria-label="فلتر المنطقة"></div>
+        <p class="count-line" id="countLine"></p>
+        <div class="grid" id="productGrid"></div>
+        <div class="empty" id="emptyGrid" data-i18n-html="emptyGrid"><b>مفيش حاجة مطابقة</b>جرّب كلمة تانية، أو شيل الفلتر وشوف الكل.</div>
+        <div class="how reveal">
+          <h3 data-i18n="howTitle">البيع والشرا هنا ماشيين إزاي؟</h3>
+          <ol>
+            <li data-i18n-html="howStep1">البائع يصوّر الحاجة من كذا زاوية، <b>ومنها صورة للعيب</b> لو فيه.</li>
+            <li data-i18n-html="howStep2">التقييم بيطلع درجة حالة وسعر، ولو الثقة تحت <b>0.80</b> الإعلان بيستنى مراجعة بشرية.</li>
+            <li data-i18n="howStep3">المشتري يقابل البائع في مكان عام، يعاين، وبعدين يدفع.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCT -->
+    <section class="page" data-page="product">
+      <div class="phead">
+        <button class="back" data-go="home" data-i18n-aria="backAria" aria-label="رجوع"><svg class="ic"><use href="#i-arrow"/></svg></button>
+        <div><h2 style="font-size:20px" data-i18n="prodPageTitle">تفاصيل الإعلان</h2><p id="prodCat"></p></div>
+      </div>
+      <div class="product-layout">
+        <div class="prod-gallery">
+          <div class="prod-img">
+            <img id="prodImg" alt="">
+            <span class="status-tag" id="prodStatus" style="display:none"></span>
+          </div>
+          <div class="thumbs" id="thumbs"></div>
+        </div>
+        <div class="inner prod-details">
+          <h3 class="prod-title" id="prodName"></h3>
+          <p class="meta" id="prodMeta" style="font-size:13.5px"></p>
+          <div class="tags" id="prodTags"></div>
+          <div class="price-row" style="margin-top:13px">
+            <span class="big-price" id="prodPrice"></span>
+            <span class="old-price" id="prodOld" style="font-size:14px"></span>
+          </div>
+          <p class="hint" style="margin:3px 0 16px" data-i18n="prodPayHint">الدفع بعد المعاينة في المقابلة. لو الحاجة مش زي الصور والوصف، تقدر ترفض ومش هتدفع حاجة.</p>
+
+          <div class="panel ink">
+            <h3 data-i18n="prodWhyPrice">ليه السعر ده؟</h3>
+            <div id="breakdown"></div>
+            <p class="hint" style="margin:10px 0 0" data-i18n="prodBreakHint">الحساب ده طالع من سعر الجديد التقريبي ودرجة الحالة والعيوب الظاهرة في الصور، وهو نفس الحساب اللي البائع شافه قبل النشر.</p>
+          </div>
+
+          <div class="panel">
+            <h3 data-i18n="prodVisibleChecks">اللي باين من الصور</h3>
+            <ul class="check" id="prodChecks"></ul>
+            <p class="hint" style="margin:11px 0 0" id="prodConf"></p>
+          </div>
+
+          <p class="note-quote" id="sellerNote"></p>
+          <div class="panel seller" style="margin-top:13px">
+            <div class="avatar" id="sellerAvatar">؟</div>
+            <div><h4 id="sellerName"></h4><p id="sellerSub"></p></div>
+          </div>
+
+          <button class="btn" id="buyBtn" data-i18n="buyBtn">اشتري وقابل البائع</button>
+          <button class="btn ghost" id="prodFavBtn" style="margin-top:10px"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SELL -->
+    <section class="page" data-page="sell">
+      <div class="phead">
+        <button class="back" data-go="home" data-i18n-aria="backAria" aria-label="رجوع"><svg class="ic"><use href="#i-arrow"/></svg></button>
+        <div><h2 data-i18n="sellTitle">بيع حاجة عندك</h2><p data-i18n="sellSub">ابدأ بالصور، وبعدين كام سؤال على السريع</p></div>
+      </div>
+      <div class="seller-shortcut">
+        <div class="ss-text">
+          <svg class="ic"><use href="#i-spark"/></svg>
+          <span data-i18n="sellToSellerHint">محتاج صياغة إعلان جذابة أو تجربة الرد التلقائي على المشترين؟</span>
+        </div>
+        <button type="button" class="ss-btn" data-go="seller"><svg class="ic"><use href="#i-spark"/></svg><span data-i18n="sellToSellerBtn">مساعد البائع بالـAI</span></button>
+      </div>
+      <div class="inner sell-layout">
+        <div class="sell-media">
+          <div class="panel ink">
+            <h3 data-i18n="sellPhotosTitle">صور الحاجة</h3>
+            <div class="uploads" id="uploads"></div>
+            <p class="hint" style="margin:11px 0 0" data-i18n="sellPhotosHint">صوّر في نور كويس ومن غير فلاتر. صورة العيب مهمة زي الصورة الرئيسية، وكل صورة بتزوّد ثقة التقييم. دوس على أي خانة واختار صورة من جهازك.</p>
+          </div>
+        </div>
+        <div class="sell-form">
+          <div class="panel">
+            <h3 data-i18n="sellAboutTitle">عن الحاجة</h3>
+            <div class="field"><label for="sellName" data-i18n="sellNameLbl">اسم الحاجة</label>
+              <input id="sellName" data-i18n-placeholder="sellNamePh" placeholder="مثال: كوتشي مقاس 42، أو موبايل بموديله">
+              <div class="sub" data-i18n="sellNameSub">اكتب المقاس أو الموديل لو ينفع، ده بيساعد المشتري يقرر بسرعة.</div></div>
+            <div class="field"><label for="sellCat" data-i18n="sellCatLbl">التصنيف</label>
+              <select id="sellCat">
+                <option value="" selected data-i18n="sellCatPh">اختار التصنيف</option>
+                <option value="ملابس" data-i18n="catClothing">ملابس</option>
+                <option value="أحذية" data-i18n="catShoes">أحذية</option>
+                <option value="موبايلات وإلكترونيات" data-i18n="catElec">موبايلات وإلكترونيات</option>
+                <option value="شنط واكسسوارات" data-i18n="catBags">شنط واكسسوارات</option>
+                <option value="حاجات بيت" data-i18n="catHome">حاجات بيت</option>
+                <option value="أخرى" data-i18n="catOther">أخرى</option>
+              </select></div>
+            <div class="field"><label for="sellArea" data-i18n="sellAreaLbl">منطقتك</label>
+              <select id="sellArea">
+                <option value="" selected data-i18n="sellAreaPh">اختار منطقتك</option>
+                <option value="المنتزه" data-i18n="areaMontaza">المنتزه</option>
+                <option value="المندرة" data-i18n="areaMandara">المندرة</option>
+                <option value="العصافرة" data-i18n="areaAsafra">العصافرة</option>
+                <option value="ميامي" data-i18n="areaMiami">ميامي</option>
+                <option value="أبو قير" data-i18n="areaAbuQir">أبو قير</option>
+                <option value="سيدي بشر" data-i18n="areaSidiBishr">سيدي بشر</option>
+                <option value="باكوس" data-i18n="areaBakos">باكوس</option>
+                <option value="فلمنج" data-i18n="areaFleming">فلمنج</option>
+              </select></div>
+            <div class="field"><label for="sellNew" data-i18n="sellNewLbl">سعرها جديدة تقريبًا (جنيه)</label>
+              <input id="sellNew" inputmode="numeric" data-i18n-placeholder="sellNewPh" placeholder="مثال: 900">
+              <div class="sub" data-i18n="sellNewSub">ده أساس حساب السعر، فخليه قريب من الحقيقي.</div></div>
+            <div class="field"><label for="sellUsage" data-i18n="sellUsageLbl">استعمالها قد إيه؟</label>
+              <select id="sellUsage">
+                <option value="" selected data-i18n="sellUsagePh">اختار الأقرب لحالتها</option>
+                <option value="light" data-i18n="usageLight">استعمال خفيف، شبه جديدة</option>
+                <option value="mid" data-i18n="usageMid">استعمال متوسط، باين عليها شوية</option>
+                <option value="heavy" data-i18n="usageHeavy">استعمال تقيل، مستهلكة</option>
+              </select></div>
+            <div class="field"><label for="sellDefect" data-i18n="sellDefectLbl">فيه عيوب باينة؟</label>
+              <select id="sellDefect">
+                <option value="" selected data-i18n="sellDefectPh">اختار الأقرب</option>
+                <option value="none" data-i18n="defNone">مفيش عيوب باينة</option>
+                <option value="minor" data-i18n="defMinor">خدوش أو علامات بسيطة</option>
+                <option value="major" data-i18n="defMajor">عيب واضح (كسر، قطع، بقعة)</option>
+              </select></div>
+            <div class="field" style="margin:0"><label for="sellAcc" data-i18n="sellAccLbl">العلبة والملحقات</label>
+              <select id="sellAcc">
+                <option value="" selected data-i18n="sellAccPh">اختار الأقرب</option>
+                <option value="full" data-i18n="accFull">موجودة وكاملة</option>
+                <option value="partial" data-i18n="accPartial">موجود جزء منها</option>
+                <option value="none" data-i18n="accNone">مش موجودة</option>
+              </select></div>
+          </div>
+          <p class="err" id="sellErr"></p>
+          <button class="btn black" id="evalBtn" data-i18n="evalBtn">قيّمها واحسب السعر</button>
+          <p class="hint" style="text-align:center;margin-top:11px" data-i18n="sellFooterHint">إنت مش هتكتب سعر البيع. السعر بيتحسب من إجاباتك والصور، وهنوريك تفكيكه قبل ما تنشر.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESULT -->
+    <section class="page" data-page="result">
+      <div class="phead">
+        <button class="back" data-go="sell" data-i18n-aria="backAria" aria-label="رجوع"><svg class="ic"><use href="#i-arrow"/></svg></button>
+        <div><h2 data-i18n="resTitle">نتيجة التقييم</h2><p data-i18n="resSub">راجعها قبل ما الإعلان ينزل</p></div>
+      </div>
+      <div class="inner narrow">
+        <div class="result-empty" id="resultEmpty">
+          <b data-i18n="resEmptyTitle">لسه مقيّمتش حاجة — ابدأ من بيع</b>
+          <p data-i18n="resEmptyDesc">ارفع صورة واحدة على الأقل وجاوب كام سؤال، وهنطلعلك تقدير أولي للدرجة والسعر هنا.</p>
+          <button class="btn" data-go="sell" data-i18n="resEmptyBtn">بيع حاجة وقيّمها</button>
+        </div>
+        <div id="resultContent" style="display:none">
+          <div class="report">
+            <div class="report-head"><h3 data-i18n="repHead">تقدير أولي من إجاباتك والصور</h3><span id="repDate"></span></div>
+            <div class="report-body">
+              <div class="report-top">
+                <div class="rt-name"><b id="resName"></b><span id="resMeta"></span></div>
+                <div class="stamp"><div><b id="resGrade">B</b><span data-i18n="stampLbl">درجة الحالة</span></div></div>
+              </div>
+              <div id="resRows"></div>
+              <div class="conf-line">
+                <b data-i18n="confLbl">ثقة التقييم</b>
+                <div class="bar"><i id="confBar" style="width:80%"></i></div>
+                <b dir="ltr" id="confVal">0.80</b>
+              </div>
+              <p class="hint" id="confWhy" style="margin:9px 0 0"></p>
+              <p class="hint" style="margin:6px 0 0" data-i18n="repDisclaimer">ده تقدير أولي، والمراجعة البشرية بتأكد الدرجة قبل النشر لو الثقة قليلة.</p>
+            </div>
+          </div>
+          <div class="review" id="reviewBox">
+            <h4 data-i18n="reviewTitle">الإعلان هيستنى مراجعة بشرية</h4>
+            <p id="reviewText"></p>
+          </div>
+          <div class="panel">
+            <h3 data-i18n="resChecksTitle">اللي اتبنى عليه التقييم</h3>
+            <ul class="check" id="resChecks"></ul>
+          </div>
+          <button class="btn" id="publishBtn"></button>
+          <button class="btn ghost" data-go="sell" style="margin-top:10px" data-i18n="resEditBtn">ارجع عدّل الصور أو الإجابات</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHECKOUT -->
+    <section class="page" data-page="checkout">
+      <div class="phead">
+        <button class="back" data-go="product" data-i18n-aria="backAria" aria-label="رجوع"><svg class="ic"><use href="#i-arrow"/></svg></button>
+        <div><h2 data-i18n="coTitle">تأكيد الشراء</h2><p data-i18n="coSub">مفيش دفع دلوقتي، الدفع بعد المعاينة</p></div>
+      </div>
+      <div class="inner narrow" id="checkoutBody"></div>
+    </section>
+
+    <!-- ORDERS -->
+    <section class="page" data-page="orders">
+      <div class="phead">
+        <button class="back" data-go="profile" data-i18n-aria="backAria" aria-label="رجوع"><svg class="ic"><use href="#i-arrow"/></svg></button>
+        <div><h2 data-i18n="ordersTitle">طلباتي</h2><p data-i18n="ordersSub">المقابلات اللي اتفقت عليها</p></div>
+      </div>
+      <div class="inner orders-inner">
+        <div id="ordersList"></div>
+        <div class="empty" id="ordersEmpty" data-i18n-html="ordersEmpty"><b>لسه مفيش طلبات</b>أول ما تأكد شراء حاجة، هتلاقي معاد المقابلة ومكانها هنا.</div>
+        <button class="btn ghost" data-go="home" style="margin-top:14px" data-i18n="browseBtn">شوف الإعلانات</button>
+      </div>
+    </section>
+
+    <!-- FAVORITES -->
+    <section class="page" data-page="favorites">
+      <div class="phead">
+        <button class="back" data-go="home" data-i18n-aria="backAria" aria-label="رجوع"><svg class="ic"><use href="#i-arrow"/></svg></button>
+        <div><h2 data-i18n="favsTitle">المفضلة</h2><p id="favSub"></p></div>
+      </div>
+      <div class="inner fav-inner">
+        <div id="favList"></div>
+        <div class="empty" id="favEmpty" data-i18n-html="favsEmpty"><b>المفضلة فاضية</b>دوس على القلب في أي إعلان وهيظهر هنا.</div>
+      </div>
+    </section>
+
+    <!-- PROFILE -->
+    <section class="page" data-page="profile">
+      <div class="apphead profile-head">
+        <div class="row">
+          <div style="display:flex;gap:12px;align-items:center">
+            <div class="avatar" id="profileAvatar" style="background:var(--surface);color:var(--orange-dark);border:2px solid var(--border)">؟</div>
+            <div class="name" style="font-size:20px"><span id="profileName"></span><small id="profileSub" style="display:block;font-size:12.5px;font-weight:500" data-i18n="profileSub">نسخة عرض تجريبية</small></div>
+          </div>
+        </div>
+      </div>
+      <div class="inner profile-inner">
+        <div class="stats">
+          <div class="stat"><b id="statBought">0</b><span data-i18n="statBought">اشتريت</span></div>
+          <div class="stat"><b id="statSold">0</b><span data-i18n="statSold">إعلاناتي</span></div>
+          <div class="stat"><b style="font-size:15px;padding-top:6px" data-i18n="statRatingVal">لسه مفيش</b><span data-i18n="statRating">تقييم</span></div>
+        </div>
+        <p class="hint" id="profileHint" style="margin:-4px 0 14px"></p>
+        <div class="panel">
+          <h3 data-i18n="gradeGuideTitle">درجات الحالة معناها إيه؟</h3>
+          <div class="grade-guide">
+            <div class="gr"><span class="tag gA">A</span><span data-i18n="gradeDescA">شبه جديدة، استعمال خفيف ومفيش عيوب باينة</span></div>
+            <div class="gr"><span class="tag gB">B</span><span data-i18n="gradeDescB">حالة كويسة، علامات استعمال بسيطة</span></div>
+            <div class="gr"><span class="tag gC">C</span><span data-i18n="gradeDescC">مستهلكة شوية، بس شغالة وسليمة في الأساس</span></div>
+            <div class="gr"><span class="tag gD">D</span><span data-i18n="gradeDescD">فيها عيب واضح مذكور في الإعلان والسعر واخده في حسابه</span></div>
+          </div>
+        </div>
+        <div class="panel" id="myPendingPanel">
+          <h3 data-i18n="pendingTitle">إعلانات قيد المراجعة البشرية</h3>
+          <div id="myPending"></div>
+          <p class="hint" id="pendingHint" style="margin:9px 0 0" data-i18n="pendingHint">دي مش ظاهرة في الرئيسية، ومش هتظهر غير لما المراجعة تأكد الدرجة والسعر.</p>
+        </div>
+        <div class="menu">
+          <button data-go="orders"><span class="mic"><svg class="ic"><use href="#i-box"/></svg></span><span data-i18n="menuOrders">طلباتي والمقابلات</span><span class="arr"><svg class="ic"><use href="#i-arrow"/></svg></span></button>
+          <button data-go="favorites"><span class="mic"><svg class="ic"><use href="#i-heart"/></svg></span><span data-i18n="menuFavs">المفضلة</span><span class="arr"><svg class="ic"><use href="#i-arrow"/></svg></span></button>
+          <button data-go="sell"><span class="mic"><svg class="ic"><use href="#i-camera"/></svg></span><span data-i18n="menuSell">بيع حاجة جديدة</span><span class="arr"><svg class="ic"><use href="#i-arrow"/></svg></span></button>
+          <button data-go="seller"><span class="mic"><svg class="ic"><use href="#i-spark"/></svg></span><span data-i18n="menuSeller">مساعد البائع (AI)</span><span class="arr"><svg class="ic"><use href="#i-arrow"/></svg></span></button>
+          <button data-go="admin"><span class="mic"><svg class="ic"><use href="#i-shield"/></svg></span><span data-i18n="menuAdmin">لوحة الأدمن (عرض)</span><span class="arr"><svg class="ic"><use href="#i-arrow"/></svg></span></button>
+          <button data-go="delivery"><span class="mic"><svg class="ic"><use href="#i-truck"/></svg></span><span data-i18n="menuDelivery">لوحة الديليفري (عرض)</span><span class="arr"><svg class="ic"><use href="#i-arrow"/></svg></span></button>
+          <button id="logoutBtn"><span class="mic"><svg class="ic"><use href="#i-out"/></svg></span><span data-i18n="menuLogout">تسجيل الخروج</span><span class="arr"><svg class="ic"><use href="#i-arrow"/></svg></span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOGIN -->
+    <section class="page" data-page="login">
+      <div class="login-wrap">
+        <div class="logo" id="loginLogo" aria-hidden="true">ف</div>
+        <h2 data-i18n="loginTitle">أهلًا بيك في آنتي فصال</h2>
+        <p data-i18n="loginDesc">ادخل برقم موبايلك. هنبعتلك كود تأكيد، ومش هنطلب منك أي دفع مقدم في أي مرحلة.</p>
+        <div class="seg">
+          <button id="tabLogin" class="on" type="button" data-i18n="tabLogin">عندي حساب</button>
+          <button id="tabSignup" type="button" data-i18n="tabSignup">حساب جديد</button>
+        </div>
+        <div class="field" id="nameField" style="display:none"><label for="loginName" data-i18n="loginNameLbl">اسمك</label>
+          <input id="loginName" data-i18n-placeholder="loginNamePh" placeholder="الاسم الأول يكفي"></div>
+        <div class="field"><label for="loginPhone" data-i18n="loginPhoneLbl">رقم الموبايل</label>
+          <input id="loginPhone" inputmode="tel" placeholder="01xxxxxxxxx" dir="ltr">
+          <div class="sub" data-i18n="loginPhoneSub">11 رقم وبيبدأ بـ 01.</div></div>
+        <div class="field"><label data-i18n="loginOtpLbl">كود التأكيد</label>
+          <div class="otp">
+            <input maxlength="1" inputmode="numeric" data-i18n-aria="otpAria1" aria-label="رقم 1">
+            <input maxlength="1" inputmode="numeric" data-i18n-aria="otpAria2" aria-label="رقم 2">
+            <input maxlength="1" inputmode="numeric" data-i18n-aria="otpAria3" aria-label="رقم 3">
+            <input maxlength="1" inputmode="numeric" data-i18n-aria="otpAria4" aria-label="رقم 4">
+          </div>
+          <div class="sub" data-i18n="loginOtpSub">في نسخة العرض دي اكتب أي 4 أرقام.</div></div>
+        <p class="err" id="loginErr"></p>
+        <button class="btn" id="loginBtn"></button>
+        <button class="btn ghost" id="guestBtn" style="margin-top:10px" data-i18n="guestBtn">اتفرج من غير حساب</button>
+      </div>
+    </section>
+
+    <!-- ADMIN (DEMO) -->
+    <section class="page" data-page="admin">
+      <div class="phead">
+        <button class="back" data-go="profile" data-i18n-aria="backAria" aria-label="رجوع"><svg class="ic"><use href="#i-arrow"/></svg></button>
+        <div><h2 data-i18n="adminTitle">لوحة الأدمن</h2><p data-i18n="adminSub">إدارة الإعلانات وطابور المراجعة البشرية</p></div>
+      </div>
+      <div class="inner admin-inner">
+        <div class="demo-note-bar" data-i18n="adminDemoNote">لوحة عرض تجريبية — الإحصائيات والطلبات والعناصر التجريبية محفوظة في الذاكرة فقط ومفيش سيرفر فعلي.</div>
+
+        <div class="admin-stats">
+          <div class="stat"><b id="admStatTotal">0</b><span data-i18n="admStatTotal">إجمالي الإعلانات</span></div>
+          <div class="stat"><b id="admStatAvail" class="c-green-txt">0</b><span data-i18n="admStatAvail">متاح على الرئيسية</span></div>
+          <div class="stat"><b id="admStatPending" class="c-amber-txt">0</b><span data-i18n="admStatPending">بانتظار المراجعة</span></div>
+          <div class="stat"><b id="admStatOrders" class="c-orange-txt">0</b><span data-i18n="admStatOrders">الطلبات</span></div>
+        </div>
+
+        <div class="admin-charts">
+          <div class="panel">
+            <h3 data-i18n="admStatusChartTitle">توزيع الإعلانات حسب الحالة</h3>
+            <div class="chart-bars" id="admStatusBars"></div>
+          </div>
+          <div class="panel">
+            <h3 data-i18n="admGradeChartTitle">توزيع درجات الحالة (A–D)</h3>
+            <div class="chart-bars" id="admGradeBars"></div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head-row">
+            <h3><span data-i18n="admQueueTitle">طابور المراجعة البشرية (تحت 0.80)</span><span class="pill-count" id="admPendingBadge">0</span></h3>
+            <button type="button" class="mini-btn" id="admResetQueueBtn"><svg class="ic"><use href="#i-refresh"/></svg><span data-i18n="admResetQueue">إعادة ضبط العينات</span></button>
+          </div>
+          <p class="hint" style="margin:0 0 12px" data-i18n="admQueueHint">أي إعلان ثقة تقييمه أقل من 0.80 بيتوقف هنا ومش بيظهر على الرئيسية غير بعد الموافقة.</p>
+          <div id="admPendingList" class="queue-list"></div>
+          <div class="empty" id="admPendingEmpty" data-i18n-html="admPendingEmpty"><b>الطابور فاضي</b>مفيش إعلانات مستنية مراجعة دلوقتي. تقدر تعيد ضبط عينات العرض من الزرار فوق.</div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head-row">
+            <h3><span data-i18n="admOrdersTitle">نظرة عامة على الطلبات</span><span class="pill-count" id="admOrdersBadge">0</span></h3>
+          </div>
+          <div id="admOrdersList" class="adm-orders-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DELIVERY (DEMO) -->
+    <section class="page" data-page="delivery">
+      <div class="phead">
+        <button class="back" data-go="profile" data-i18n-aria="backAria" aria-label="رجوع"><svg class="ic"><use href="#i-arrow"/></svg></button>
+        <div><h2 data-i18n="delivTitle">الديليفري / المندوب</h2><p data-i18n="delivSub">لوحة متابعة وتوزيع الطلبات التجريبية</p></div>
+      </div>
+      <div class="inner deliv-inner">
+        <div class="demo-note-bar" data-i18n="delivDemoNote">محاكاة عرض تجريبية — المندوبين والمسارات والأرقام للعرض فقط ومفيش تتبع فعلي.</div>
+
+        <div class="deliv-stats">
+          <div class="stat"><b id="delivStatActive" class="c-orange-txt">0</b><span data-i18n="delivStatActive">نشط الآن (عرض)</span></div>
+          <div class="stat"><b id="delivStatDone" class="c-green-txt">0</b><span data-i18n="delivStatDone">اتسلّم النهارده (عرض)</span></div>
+          <div class="stat"><b id="delivStatPending" class="c-amber-txt">0</b><span data-i18n="delivStatPending">قيد التعيين (عرض)</span></div>
+        </div>
+
+        <div class="panel deliv-map-panel">
+          <div class="panel-head-row">
+            <h3 data-i18n="delivMapTitle">خريطة المناطق (تمثيل بصري تجريبي)</h3>
+            <span class="route-pill" id="delivMapRouteLabel"></span>
+          </div>
+          <div class="deliv-map-wrap">
+            <svg id="delivMapSvg" viewBox="0 0 680 260" role="img" data-i18n-aria="delivMapAria" aria-label="خريطة توضيحية لمناطق الإسكندرية"></svg>
+          </div>
+          <div class="deliv-retry-note">
+            <strong data-i18n="delivRetryTitle">ملاحظة محاكاة إعادة المحاولة:</strong>
+            <span data-i18n="delivRetryNote">في حالة فشل تحديث موقع المندوب، النظام التجريبي بيفترض محاولتين تلقائيتين لإعادة الاتصال (بعد 3 ثوانٍ ثم 6 ثوانٍ) قبل تحويل الحالة للمراجعة اليدوية — نص توضيحي للعرض فقط.</span>
+          </div>
+        </div>
+
+        <div class="panel-head-row" style="margin:6px 0 12px">
+          <h3 class="sec-h3" data-i18n="delivBoardTitle">لوحة توزيع الطلبات</h3>
+          <button type="button" class="mini-btn" id="delivResetBtn"><svg class="ic"><use href="#i-refresh"/></svg><span data-i18n="delivResetBtn">إعادة ضبط اللوحة</span></button>
+        </div>
+        <div id="delivCards" class="deliv-cards"></div>
+      </div>
+    </section>
+
+    <!-- SELLER AI ASSISTANT (DEMO) -->
+    <section class="page" data-page="seller">
+      <div class="phead">
+        <button class="back" data-go="profile" data-i18n-aria="backAria" aria-label="رجوع"><svg class="ic"><use href="#i-arrow"/></svg></button>
+        <div><h2 data-i18n="sellerAiTitle">مساعد البائع</h2><p data-i18n="sellerAiSub">توليد إعلان صادق ومُحاكاة الرد التلقائي بالسعر الثابت</p></div>
+      </div>
+      <div class="inner seller-inner">
+        <div class="demo-note-bar" data-i18n="sellerDemoNote">نسخة محاكاة تجريبية — الصياغات والردود بتتولد محليًا من بيانات الإعلان بدون إرسال حقيقي أو مبالغة.</div>
+
+        <div class="panel seller-picker">
+          <div class="field" style="margin:0">
+            <label for="sellerListingSelect" data-i18n="sellerPickLbl">اختار الإعلان</label>
+            <select id="sellerListingSelect"></select>
+          </div>
+          <div id="sellerListingPreview" class="seller-preview-row"></div>
+        </div>
+
+        <div class="seg seller-tabs" role="tablist" data-i18n-aria="sellerTabsAria" aria-label="أدوات مساعد البائع">
+          <button id="tabSellerMkt" class="on" type="button" role="tab" aria-selected="true" aria-controls="sellerMktPane" data-i18n="sellerTabMkt">مولّد التسويق</button>
+          <button id="tabSellerReply" type="button" role="tab" aria-selected="false" aria-controls="sellerReplyPane" data-i18n="sellerTabReply">صندوق الرد التلقائي</button>
+        </div>
+
+        <!-- TAB A: MARKETING GENERATOR -->
+        <div id="sellerMktPane" class="seller-pane" role="tabpanel">
+          <div class="panel">
+            <div class="panel-head-row">
+              <h3 data-i18n="mktHead">توليد نص إعلاني صادق</h3>
+              <span class="hint-pill" data-i18n="mktVariantsHint">3 صياغات مختلفة</span>
+            </div>
+            <p class="hint" style="margin:0 0 14px" data-i18n="mktDesc">المساعد بيكتب الإعلان من الدرجة والسعر والعيوب الحقيقية المسجلة في الإعلان — من غير وعود زيادة أو تغيير في السعر الثابت.</p>
+            <div class="mkt-actions">
+              <button type="button" class="btn" id="mktGenBtn"><svg class="ic"><use href="#i-spark"/></svg><span data-i18n="mktGenBtn">ولّد الإعلان</span></button>
+              <button type="button" class="btn ghost" id="mktRegenBtn" style="display:none"><svg class="ic"><use href="#i-refresh"/></svg><span data-i18n="mktRegenBtn">صياغة تانية</span></button>
+              <button type="button" class="btn black" id="mktCopyBtn" style="display:none"><svg class="ic"><use href="#i-copy"/></svg><span data-i18n="mktCopyBtn">نسخ الإعلان</span></button>
+            </div>
+
+            <div id="mktLoading" class="mkt-skel" style="display:none" aria-live="polite">
+              <div class="mkt-typing-row"><span class="typing-dots"><i></i><i></i><i></i></span><span data-i18n="mktLoadingTxt">المساعد بيجهز صياغة صادقة للإعلان...</span></div>
+              <div class="skel-line w60"></div>
+              <div class="skel-line w85"></div>
+              <div class="skel-line w85"></div>
+              <div class="skel-line w45"></div>
+            </div>
+
+            <div id="mktEmpty" class="result-empty" style="margin-top:16px">
+              <b data-i18n="mktEmptyTitle">لسه مولّدتش إعلان للمنتج ده</b>
+              <p style="margin-bottom:0" data-i18n="mktEmptyDesc">دوس «ولّد الإعلان» وهنطلعلك عنوان جذاب، نص متوازن، هاشتاجات، و3 نصايح للنشر.</p>
+            </div>
+
+            <div id="mktOutput" class="mkt-out-card" style="display:none">
+              <div class="mkt-out-head">
+                <span class="pill-count" id="mktVariantBadge"></span>
+                <span class="hint-sm-tag" data-i18n="mktHonestTag">ملتزم بالدرجة والعيوب الحقيقية</span>
+              </div>
+              <div class="mkt-block">
+                <span class="mkt-lbl" data-i18n="mktTitleLbl">العنوان المقترح</span>
+                <h4 id="mktOutTitle"></h4>
+              </div>
+              <div class="mkt-block">
+                <span class="mkt-lbl" data-i18n="mktBodyLbl">نص الإعلان</span>
+                <p id="mktOutBody" class="mkt-body-txt"></p>
+              </div>
+              <div class="mkt-block">
+                <span class="mkt-lbl" data-i18n="mktTagsLbl">الهاشتاجات</span>
+                <div id="mktOutTags" class="mkt-tags"></div>
+              </div>
+              <div class="mkt-block">
+                <span class="mkt-lbl" data-i18n="mktTipsLbl">3 نصايح للنشر</span>
+                <ol id="mktOutTips" class="mkt-tips"></ol>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB B: AUTO-REPLY INBOX -->
+        <div id="sellerReplyPane" class="seller-pane" role="tabpanel" style="display:none">
+          <div class="panel">
+            <div class="ar-sim-banner" data-i18n="arSimNotice">محاكاة فقط — الأسئلة افتراضية ومفيش أي رسالة بتتبعت فعليًا. الردود بتحافظ على السعر الثابت بأدب.</div>
+
+            <div class="ar-controls">
+              <div class="ar-toggle-row">
+                <div>
+                  <strong data-i18n="arToggleLbl">الرد التلقائي</strong>
+                  <span class="ar-state-pill" id="arToggleState">OFF</span>
+                </div>
+                <button type="button" class="switch" id="arToggle" role="switch" aria-checked="false" data-i18n-aria="arToggleAria" aria-label="تفعيل الرد التلقائي"><span></span></button>
+              </div>
+
+              <div class="ar-mode-row">
+                <span class="mkt-lbl" style="margin:0" data-i18n="arModeLbl">وضع الرد</span>
+                <div class="seg-sm">
+                  <button type="button" id="arModeReview" class="on" data-i18n="arModeReview">مراجعة قبل الإرسال</button>
+                  <button type="button" id="arModeAuto" data-i18n="arModeAuto">إرسال تلقائي</button>
+                </div>
+              </div>
+
+              <button type="button" class="btn ghost ar-sim-btn" id="arSimBuyerBtn"><svg class="ic"><use href="#i-chat"/></svg><span data-i18n="arSimBuyerBtn">محاكاة سؤال مشتري</span></button>
+            </div>
+
+            <div id="arThread" class="ar-thread" aria-live="polite">
+              <div id="arThreadEmpty" class="empty" style="display:block" data-i18n-html="arThreadEmpty"><b>مفيش رسائل لسه</b>فعّل «الرد التلقائي» أو دوس «محاكاة سؤال مشتري» لتجربة ردود المساعد.</div>
+            </div>
+
+            <div id="arDraftBox" class="ar-draft-box" style="display:none">
+              <div class="panel-head-row" style="margin-bottom:8px">
+                <strong data-i18n="arDraftTitle">مسودة رد المساعد — راجعها وعدّلها قبل الإرسال</strong>
+                <span class="hint-sm-tag" data-i18n="arReviewTag">وضع المراجعة</span>
+              </div>
+              <textarea id="arDraftInput" rows="3"></textarea>
+              <div class="ar-draft-actions">
+                <button type="button" class="btn" id="arSendDraftBtn"><svg class="ic"><use href="#i-send"/></svg><span data-i18n="arSendDraftBtn">ابعت الرد</span></button>
+                <button type="button" class="btn ghost" id="arDiscardDraftBtn" data-i18n="arDiscardBtn">تجاهل</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Floating AI Chat Assistant -->
+  <button class="chat-fab" id="chatFab" type="button" aria-expanded="false" aria-controls="chatPanel" data-i18n-aria="chatFabAria" aria-label="افتح المساعد">
+    <svg class="ic"><use href="#i-chat"/></svg>
+    <span data-i18n="chatFabLbl">المساعد</span>
+  </button>
+
+  <aside class="chat-panel" id="chatPanel" role="dialog" aria-modal="false" aria-labelledby="chatPanelTitle" aria-hidden="true">
+    <div class="chat-head">
+      <div class="chat-head-info">
+        <div class="chat-avatar" aria-hidden="true"><svg class="ic"><use href="#i-spark"/></svg></div>
+        <div>
+          <h3 id="chatPanelTitle" data-i18n="chatTitle">مساعد آنتي فصال (تجريبي)</h3>
+          <p data-i18n="chatSub">بيبحث ويقارن في الإعلانات التجريبية فقط</p>
+        </div>
+      </div>
+      <button type="button" class="chat-close" id="chatCloseBtn" data-i18n-aria="chatCloseAria" aria-label="اقفل الشات"><svg class="ic"><use href="#i-x"/></svg></button>
+    </div>
+    <div class="chat-messages" id="chatMessages" aria-live="polite"></div>
+    <div class="chat-suggestions" id="chatSuggestions"></div>
+    <div class="chat-input-row">
+      <input id="chatInput" type="text" autocomplete="off" data-i18n-placeholder="chatInputPh" data-i18n-aria="chatInputAria" placeholder="اسأل عن منتج أو قارن بين اتنين…" aria-label="اكتب رسالتك للمساعد">
+      <button type="button" id="chatSendBtn" data-i18n-aria="chatSendAria" aria-label="إرسال"><svg class="ic"><use href="#i-send"/></svg></button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</div>
+
+<script src="assets-data.js"></script>
+<script>document.getElementById("prodImg").src=window.assetUrl("assets/phone.jpg");</script>
+<script src="app.js"></script>
+
+<script src="app2.js"></script>
+<script src="features.js"></script>
+</body>
+</html>
